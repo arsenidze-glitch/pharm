@@ -1,0 +1,1 @@
+import {Empty} from '@/components/shop-ui';export default function NotFound(){return <main className="wrap inner" style={{paddingTop:32}}><Empty title="404 — страница не найдена" text="Возможно, ссылка устарела. Найти нужную технику можно в каталоге или через поиск."/></main>}
